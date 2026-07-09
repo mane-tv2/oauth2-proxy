@@ -14,6 +14,7 @@ ARG VERSION
 #  multiple platforms.
 FROM --platform=${BUILDPLATFORM} ${BUILD_IMAGE} AS builder
 
+
 # Copy sources
 WORKDIR $GOPATH/src/github.com/oauth2-proxy/oauth2-proxy
 
